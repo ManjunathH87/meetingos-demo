@@ -1,0 +1,7 @@
+{
+  "name": "MeetingOS",
+  "description": "AI-powered meeting intelligence platform. Turn conversations into actionable outcomes with real-time transcription, automated summaries, and seamless integrations.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
